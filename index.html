@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-page">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p id="login-error" style="color:red;"></p>
+  </div>
+
+  <div id="app-page" style="display:none;">
+    <header>
+      <button onclick="showSection('profile')">Profile</button>
+      <button onclick="showSection('weather')">Weather</button>
+      <button onclick="logout()">Logout</button>
+    </header>
+
+    <section id="profile-section" style="display:none;">
+      <h2>Profile</h2>
+      <img id="profile-img" src="https://via.placeholder.com/100" alt="Avatar" />
+      <p><strong>Name:</strong> <span id="user-name"></span></p>
+      <p><strong>Email:</strong> <span id="user-email"></span></p>
+    </section>
+
+    <section id="weather-section" style="display:none;">
+      <h2>Weather</h2>
+      <button onclick="getWeather()">Get Weather</button>
+      <div id="weather-result"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
